@@ -1,0 +1,19 @@
+# Python environments
+venv/
+.venv/
+.venv312/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
